@@ -1,6 +1,4 @@
-# Jose Muñoz Gomez-Lobo
-
-**Odoo Developer & SysAdmin — from the data model to the firewall**
+# Odoo Developer & SysAdmin — from the data model to the firewall**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Odoo](https://img.shields.io/badge/Odoo-714B67?style=flat&logo=odoo&logoColor=white)
