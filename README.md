@@ -22,7 +22,7 @@ Odoo developer and systems administrator, end-to-end: from the data model to the
 
 **Tech** — Python · JavaScript (OWL) · SQL · Bash · Odoo · PostgreSQL + pgvector · LiteLLM · MCP · RAG · Docker · Proxmox · Linux · Nginx · Prometheus · Grafana · WireGuard / OpenVPN
 
-Here I only publish personal projects — client work stays private. For the full background, see [LinkedIn](https://www.linkedin.com/in/josemu%C3%B1ozgl/).
+Here I only publish personal projects. For the full background, see [LinkedIn](https://www.linkedin.com/in/josemu%C3%B1ozgl/).
 
 📫 [LinkedIn](https://www.linkedin.com/in/josemu%C3%B1ozgl/) · josemglobo@gmail.com
 
@@ -38,6 +38,6 @@ Desarrollador Odoo y administrador de sistemas, end-to-end: del modelo de datos 
 
 **Stack** — Python · JavaScript (OWL) · SQL · Bash · Odoo · PostgreSQL + pgvector · LiteLLM · MCP · RAG · Docker · Proxmox · Linux · Nginx · Prometheus · Grafana · WireGuard / OpenVPN
 
-Aquí solo publico proyectos personales — el trabajo de clientes queda privado. Para el recorrido completo, [LinkedIn](https://www.linkedin.com/in/josemu%C3%B1ozgl/).
+Aquí solo publico proyectos personales. Para el recorrido completo, [LinkedIn](https://www.linkedin.com/in/josemu%C3%B1ozgl/).
 
 📫 [LinkedIn](https://www.linkedin.com/in/josemu%C3%B1ozgl/) · josemglobo@gmail.com
